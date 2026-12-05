@@ -1,6 +1,6 @@
 # math-tiles
 
-Arithmetic practice app for primary school children. Built with React 19, Vite 8, TypeScript 5 (strict), Tailwind CSS 4, and react-router-dom v6 (HashRouter).
+Arithmetic practice app for primary school children. Built with React 19, Vite 8, TypeScript 5 (strict), Tailwind CSS 4, and React Router v7 (HashRouter).
 
 ## Commands
 

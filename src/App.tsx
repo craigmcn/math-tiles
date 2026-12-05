@@ -1,4 +1,4 @@
-import { HashRouter as Router, Routes, Route } from "react-router-dom";
+import { HashRouter as Router, Routes, Route } from "react-router";
 import StoreProvider from "./store";
 import { MenuButton } from "./components/MenuButton";
 import { Menu } from "./components/Menu";

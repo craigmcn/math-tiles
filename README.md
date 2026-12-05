@@ -21,7 +21,7 @@ Arithmetic practice app for primary school children. Choose an exercise from the
 
 - [React](https://react.dev/) 19 + [TypeScript](https://www.typescriptlang.org/) 5, built with [Vite](https://vitejs.dev/) 8
 - [Tailwind CSS](https://tailwindcss.com/) 4 via `@tailwindcss/vite` plugin (CSS-based config, no `tailwind.config.js`)
-- [react-router-dom](https://reactrouter.com/) v6 (HashRouter)
+- [React Router](https://reactrouter.com/) v7 (HashRouter)
 - Web Speech API for spoken question prompts
 
 ## Development
