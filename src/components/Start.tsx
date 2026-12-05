@@ -1,5 +1,5 @@
 import { useCallback, useContext } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 import { StoreContext } from "../store";
 import { exercises } from "../utils";
 
