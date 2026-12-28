@@ -22,7 +22,7 @@
     "format:check": "prettier --check .",
     "lint": "eslint src e2e playwright.config.ts",
     "lint:fix": "eslint src e2e playwright.config.ts --fix",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc -b",
     "prepare": "husky"
   },
   "browserslist": {
