@@ -33,7 +33,7 @@ yarn start       # dev server at http://localhost:5173
 yarn build       # type-check + build to dist/
 yarn lint        # ESLint (read-only)
 yarn lint:fix    # ESLint with auto-fix
-yarn typecheck   # tsc --noEmit
+yarn typecheck   # tsc -b
 ```
 
 ## Testing
